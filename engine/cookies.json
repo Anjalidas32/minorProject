@@ -1,0 +1,80 @@
+[
+    {
+      "domain": ".huggingface.co",
+      "expirationDate": 1753542459,
+      "hostOnly": false,
+      "httpOnly": false,
+      "name": "__stripe_mid",
+      "path": "/",
+      "sameSite": "strict",
+      "secure": true,
+      "session": false,
+      "storeId": "0",
+      "value": "bb13b6b2-18b8-4a9f-9788-30e183dae99eb77e64"
+    },
+    {
+      "domain": ".huggingface.co",
+      "expirationDate": 1722008259,
+      "hostOnly": false,
+      "httpOnly": false,
+      "name": "__stripe_sid",
+      "path": "/",
+      "sameSite": "strict",
+      "secure": true,
+      "session": false,
+      "storeId": "0",
+      "value": "6fa9eabd-e5d3-45b2-93b9-77f6d36440f84732e2"
+    },
+    {
+      "domain": "huggingface.co",
+      "expirationDate": 1753542363.847069,
+      "hostOnly": true,
+      "httpOnly": true,
+      "name": "token",
+      "path": "/",
+      "sameSite": "no_restriction",
+      "secure": true,
+      "session": false,
+      "storeId": "0",
+      "value": "IhXfVsOdcKPlmlYFwqaeYmwNNvzNtIhVTTAmoQJWGTcCFcOnZyBrSDTwRJHsLarepHrGXVrUVITfBitSUErdFXFyRudqmRSGrjnpJnhianSmUhlXrFfgQIbaxSBfKkXH"
+    },
+    {
+      "domain": ".huggingface.co",
+      "expirationDate": 1753542363.847258,
+      "hostOnly": false,
+      "httpOnly": true,
+      "name": "token",
+      "path": "/",
+      "sameSite": "lax",
+      "secure": true,
+      "session": false,
+      "storeId": "0",
+      "value": "IhXfVsOdcKPlmlYFwqaeYmwNNvzNtIhVTTAmoQJWGTcCFcOnZyBrSDTwRJHsLarepHrGXVrUVITfBitSUErdFXFyRudqmRSGrjnpJnhianSmUhlXrFfgQIbaxSBfKkXH"
+    },
+    {
+      "domain": ".huggingface.co",
+      "expirationDate": 1722352017,
+      "hostOnly": false,
+      "httpOnly": false,
+      "name": "aws-waf-token",
+      "path": "/",
+      "sameSite": "lax",
+      "secure": true,
+      "session": false,
+      "storeId": "0",
+      "value": "2bf679b1-863d-41e1-8023-82744a83e6c3:HgoAeo9xZccPAAAA:nzcS1LkURT8ZHfO+541ChtadBIqjViSrmOwO4nkGCK5tPp5DP89wsqfZiEtB1hXPNmH0Q26lmDQJ2ml4+Lf0nDTNOa85gDNLEDiqEtxMBzYIy75or+vx0deKsmdpzUfx28PTzzafpv955SkHkcGBZpXtYpGyx5wXP0P6OSyYocXlDi4KYhMKwZI0s7Di4G6J2UpvKm+yemMbrR/ssUyt"
+    },
+    {
+      "domain": "huggingface.co",
+      "expirationDate": 1723216089.265809,
+      "hostOnly": true,
+      "httpOnly": true,
+      "name": "hf-chat",
+      "path": "/",
+      "sameSite": "no_restriction",
+      "secure": true,
+      "session": false,
+      "storeId": "0",
+      "value": "9216c300-b627-4d5c-8305-8db90b1324df"
+    }
+  ]
